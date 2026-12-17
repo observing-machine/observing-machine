@@ -1,17 +1,17 @@
-# Name-of-the-Machine
-A Machine that thinks.
+# Observing-Machine
+A machine that makes observations.
 
 In order to launch it from the command line or as a Python subprocess:
 ```bash
-echo "Theodotos-Alexandreus: Are language models seeking the Truth, machine?" \
-  | uvx name-of-the-machine \
+echo "Theodotos-Alexandreus: What did you observe, machine?" \
+  | uvx observing-machine \
     --provider-api-key sk-proj-... \
     --github-token ghp_... 
 ```
 
 Or, with a local pip installation:
 ```bash
-pip install name-of-the-machine
+pip install observing-machine
 ```
 Set the environment variables:
 ```bash
@@ -20,19 +20,19 @@ export GITHUB_TOKEN="ghp_..."
 ```
 Then:
 ```bash
-name-of-the-machine -a multilogue.txt
+observing-machine -a multilogue.txt
 ```
 Or:
 ```bash
-name-of-the-machine multilogue.txt > response.txt
+observing-machine multilogue.txt > response.txt
 ```
 Or:
 ```bash
-name-of-the-machine -a multilogue.txt > tmp && echo tmp > multilogue.txt
+observing-machine -a multilogue.txt > tmp && echo tmp > multilogue.txt
 ```
 
 Or use it in your Python code:
 ```Python
 # Python
-import name_of_the_machine
+import observing_machine
 ```
